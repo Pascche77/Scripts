@@ -1,0 +1,8 @@
+layer,tok1,tok2,tok3,tok4,tok5,tok6,tok7
+surface,בְּרֵאשִׁ֖ית,בָּרָ֣א,אֱלֹהִ֑ים,אֵ֥ת,הַשָּׁמַ֖יִם,וְאֵ֥ת,הָאָֽרֶץ׃
+transliteration,be.re.Shit,ba.Ra','E.lo.Him,'et,ha.sha.Ma.yim,ve.'Et,ha.'A.retz
+lemma,בְּרֵאשִׁ֖ית,בָּרָ֣א,אֱלֹהִ֑ים,אֵ֥ת,הַשָּׁמַ֖יִם,וְאֵ֥ת,הָאָֽרֶץ׃
+strong,H7225G,H1254A,H0430G,H0853,H8064,H0853,H0776G
+morph,HR,HVqp3ms,HNcmpa,HTo,HTd,HC,HTd
+gloss_en,,,,,,,
+translation,in/ beginning,he created,God,<obj.>,the/ heavens,and/ <obj.>,the/ earth

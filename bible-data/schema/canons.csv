@@ -1,0 +1,5 @@
+canon_id,name,tradition,n_books,description
+protestant,Protestant canon,Protestant,66,39 OT + 27 NT books
+catholic,Catholic canon,Roman Catholic,73,Protocanon + 7 deuterocanonical books
+orthodox,Orthodox canon,Eastern Orthodox,79,Includes Psalm 151 and additional books
+ethiopian,Ethiopian canon,Ethiopian Orthodox,81,"Wider canon incl. Enoch, Jubilees"

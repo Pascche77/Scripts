@@ -1,0 +1,3 @@
+corr_id,corr_type,text_a,ref_a,ua_a,text_b,ref_b,ua_b,detail,confidence,source
+c001,versification,fraLSG,Gen.1.1,,engKJV2006,Gen.1.1,,"same verse, parallel corpus line 1",1.0,BibleNLP/ebible corpus
+c002,strong,TAGNT,John.1.1,TAGNT:John.1.1:02,lexicon,John.1.1,,G0746 = beginning (ἀρχή),1.0,TBESG

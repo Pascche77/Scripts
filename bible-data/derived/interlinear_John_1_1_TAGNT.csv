@@ -1,0 +1,8 @@
+layer,tok1,tok2,tok3,tok4,tok5,tok6,tok7,tok8,tok9,tok10,tok11,tok12,tok13,tok14,tok15,tok16,tok17
+surface,Ἐν,ἀρχῇ,ἦν,ὁ,"λόγος,",καὶ,ὁ,λόγος,ἦν,πρὸς,τὸν,"θεόν,",καὶ,θεὸς,ἦν,ὁ,λόγος.
+transliteration,En,archē,ēn,ho,logos,kai,ho,logos,ēn,pros,ton,theon,kai,theos,ēn,ho,logos
+lemma,ἐν,ἀρχή,εἰμί,ὁ,λόγος,καί,ὁ,λόγος,εἰμί,πρός,ὁ,θεός,καί,θεός,εἰμί,ὁ,λόγος
+strong,G1722,G0746,G1510,G3588,G3056,G2532,G3588,G3056,G1510,G4314,G3588,G2316,G2532,G2316,G1510,G3588,G3056
+morph,PREP,N-DSF,V-IAI-3S,T-NSM,N-NSM,CONJ,T-NSM,N-NSM,V-IAI-3S,PREP,T-ASM,N-ASM-T,CONJ,N-NSM-T,V-IAI-3S,T-NSM,N-NSM
+gloss_en,In [the],beginning,was,the,"Word,",and,the,Word,was,with,<the>,"God,",and,God,was,the,Word.
+translation,in,beginning,to be,the,word,and,the,word,to be,with,the,God,and,God,to be,the,word

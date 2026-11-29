@@ -1,0 +1,61 @@
+code,language,domain,expansion,source
+A-APF,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Feminine,TEGMC
+A-APF-C,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Feminine; Extra=Comparative,TEGMC
+A-APF-LG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Feminine; Name type=Location Gentilic,TEGMC
+A-APF-NUI,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Feminine; Extra=Numeral,TEGMC
+A-APF-PG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Feminine; Name type=Person Gentilic,TEGMC
+A-APM,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine,TEGMC
+A-APM-C,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Extra=Comparative,TEGMC
+A-APM-G,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Name type=Gentilic,TEGMC
+A-APM-L,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Name type=Location,TEGMC
+A-APM-LG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Name type=Location Gentilic,TEGMC
+A-APM-NUI,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Extra=Numeral,TEGMC
+A-APM-PG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Name type=Person Gentilic,TEGMC
+A-APM-TG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Masculine; Name type=Title Gentilic,TEGMC
+A-APN,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Neuter,TEGMC
+A-APN-C,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Neuter; Extra=Comparative,TEGMC
+A-APN-LG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Neuter; Name type=Location Gentilic,TEGMC
+A-APN-NUI,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Neuter; Extra=Numeral,TEGMC
+A-APN-PG,grc,full,Function=Adjective; Case=Accusative; Number=Plural; Gender=Neuter; Name type=Person Gentilic,TEGMC
+A-ASF,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine,TEGMC
+A-ASF-C,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine; Extra=Comparative,TEGMC
+A-ASF-L,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine; Name type=Location,TEGMC
+A-ASF-LG,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine; Name type=Location Gentilic,TEGMC
+A-ASF-N,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine; Extra=Negative,TEGMC
+A-ASF-PG,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine; Name type=Person Gentilic,TEGMC
+A-ASF-S,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Feminine; Extra=Superlative,TEGMC
+A-ASM,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine,TEGMC
+A-ASM-C,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Extra=Comparative,TEGMC
+A-ASM-L,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Name type=Location,TEGMC
+A-ASM-LG,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Name type=Location Gentilic,TEGMC
+A-ASM-N,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Extra=Negative,TEGMC
+A-ASM-PG,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Name type=Person Gentilic,TEGMC
+A-ASM-S,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Extra=Superlative,TEGMC
+A-ASM-T,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Masculine; Name type=Title,TEGMC
+A-ASN,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Neuter,TEGMC
+A-ASN-C,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Neuter; Extra=Comparative,TEGMC
+A-ASN-LG,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Neuter; Name type=Location Gentilic,TEGMC
+A-ASN-N,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Neuter; Extra=Negative,TEGMC
+A-ASN-PG,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Neuter; Name type=Person Gentilic,TEGMC
+A-ASN-S,grc,full,Function=Adjective; Case=Accusative; Number=Singular; Gender=Neuter; Extra=Superlative,TEGMC
+A-DPF,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Feminine,TEGMC
+A-DPF-C,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Feminine; Extra=Comparative,TEGMC
+A-DPF-LG,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Feminine; Name type=Location Gentilic,TEGMC
+A-DPF-NUI,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Feminine; Extra=Numeral,TEGMC
+A-DPF-PG,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Feminine; Name type=Person Gentilic,TEGMC
+A-DPM,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Masculine,TEGMC
+A-DPM-C,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Masculine; Extra=Comparative,TEGMC
+A-DPM-LG,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Masculine; Name type=Location Gentilic,TEGMC
+A-DPM-NUI,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Masculine; Extra=Numeral,TEGMC
+A-DPM-PG,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Masculine; Name type=Person Gentilic,TEGMC
+A-DPN,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Neuter,TEGMC
+A-DPN-LG,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Neuter; Name type=Location Gentilic,TEGMC
+A-DPN-NUI,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Neuter; Extra=Numeral,TEGMC
+A-DPN-P,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Neuter; Name type=Individual,TEGMC
+A-DPN-PG,grc,full,Function=Adjective; Case=Dative; Number=Plural; Gender=Neuter; Name type=Person Gentilic,TEGMC
+A-DSF,grc,full,Function=Adjective; Case=Dative; Number=Singular; Gender=Feminine,TEGMC
+A-DSF-C,grc,full,Function=Adjective; Case=Dative; Number=Singular; Gender=Feminine; Extra=Comparative,TEGMC
+A-DSF-L,grc,full,Function=Adjective; Case=Dative; Number=Singular; Gender=Feminine; Name type=Location,TEGMC
+A-DSF-LG,grc,full,Function=Adjective; Case=Dative; Number=Singular; Gender=Feminine; Name type=Location Gentilic,TEGMC
+A-DSF-PG,grc,full,Function=Adjective; Case=Dative; Number=Singular; Gender=Feminine; Name type=Person Gentilic,TEGMC
+A-DSF-S,grc,full,Function=Adjective; Case=Dative; Number=Singular; Gender=Feminine; Extra=Superlative,TEGMC
