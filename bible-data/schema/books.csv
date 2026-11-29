@@ -1,0 +1,75 @@
+book_id,osis_id,name_en,name_fr,testament,canon_id,ord_in_canon,chapters
+GEN,Gen,Genesis,Genèse,OT,protestant,1,50
+EXO,Exod,Exodus,Exode,OT,protestant,2,40
+LEV,Lev,Leviticus,Lévitique,OT,protestant,3,27
+NUM,Num,Numbers,Nombres,OT,protestant,4,36
+DEU,Deut,Deuteronomy,Deutéronome,OT,protestant,5,34
+JOS,Josh,Joshua,Josué,OT,protestant,6,24
+JDG,Judg,Judges,Juges,OT,protestant,7,21
+RUT,Ruth,Ruth,Ruth,OT,protestant,8,4
+1SA,1Sam,1 Samuel,1 Samuel,OT,protestant,9,31
+2SA,2Sam,2 Samuel,2 Samuel,OT,protestant,10,24
+1KI,1Kgs,1 Kings,1 Rois,OT,protestant,11,22
+2KI,2Kgs,2 Kings,2 Rois,OT,protestant,12,25
+1CH,1Chr,1 Chronicles,1 Chroniques,OT,protestant,13,29
+2CH,2Chr,2 Chronicles,2 Chroniques,OT,protestant,14,36
+EZR,Ezra,Ezra,Ezra,OT,protestant,15,10
+NEH,Neh,Nehemiah,Néhémie,OT,protestant,16,13
+EST,Esth,Esther,Esther,OT,protestant,17,10
+JOB,Job,Job,Job,OT,protestant,18,42
+PSA,Ps,Psalms,Psaumes,OT,protestant,19,150
+PRO,Prov,Proverbs,Proverbes,OT,protestant,20,31
+ECC,Eccl,Ecclesiastes,Ecclésiaste,OT,protestant,21,12
+SNG,Song,Song of Songs,Cantique des Cantiques,OT,protestant,22,8
+ISA,Isa,Isaiah,Ésaïe,OT,protestant,23,66
+JER,Jer,Jeremiah,Jérémie,OT,protestant,24,52
+LAM,Lam,Lamentations,Lamentations,OT,protestant,25,5
+EZK,Ezek,Ezekiel,Ézéchiel,OT,protestant,26,48
+DAN,Dan,Daniel,Daniel,OT,protestant,27,12
+HOS,Hos,Hosea,Osée,OT,protestant,28,14
+JOL,Joel,Joel,Joël,OT,protestant,29,3
+AMO,Amos,Amos,Amos,OT,protestant,30,9
+OBA,Obad,Obadiah,Abdias,OT,protestant,31,1
+JON,Jonah,Jonah,Jonas,OT,protestant,32,4
+MIC,Mic,Micah,Michée,OT,protestant,33,7
+NAM,Nah,Nahum,Nahum,OT,protestant,34,3
+HAB,Hab,Habakkuk,Habacuc,OT,protestant,35,3
+ZEP,Zeph,Zephaniah,Sophonie,OT,protestant,36,3
+HAG,Hag,Haggai,Aggée,OT,protestant,37,2
+ZEC,Zech,Zechariah,Zacharie,OT,protestant,38,14
+MAL,Mal,Malachi,Malachie,OT,protestant,39,4
+MAT,Matt,Matthew,Matthieu,NT,protestant,40,28
+MRK,Mark,Mark,Marc,NT,protestant,41,16
+LUK,Luke,Luke,Luc,NT,protestant,42,24
+JHN,John,John,Jean,NT,protestant,43,21
+ACT,Acts,Acts,Actes,NT,protestant,44,28
+ROM,Rom,Romans,Romains,NT,protestant,45,16
+1CO,1Cor,1 Corinthians,1 Corinthiens,NT,protestant,46,16
+2CO,2Cor,2 Corinthians,2 Corinthiens,NT,protestant,47,13
+GAL,Gal,Galatians,Galates,NT,protestant,48,6
+EPH,Eph,Ephesians,Éphésiens,NT,protestant,49,6
+PHP,Phil,Philippians,Philippiens,NT,protestant,50,4
+COL,Col,Colossians,Colossiens,NT,protestant,51,4
+1TH,1Thess,1 Thessalonians,1 Thessaloniciens,NT,protestant,52,5
+2TH,2Thess,2 Thessalonians,2 Thessaloniciens,NT,protestant,53,3
+1TI,1Tim,1 Timothy,1 Timothée,NT,protestant,54,6
+2TI,2Tim,2 Timothy,2 Timothée,NT,protestant,55,4
+TIT,Titus,Titus,Tite,NT,protestant,56,3
+PHM,Phlm,Philemon,Philémon,NT,protestant,57,1
+HEB,Heb,Hebrews,Hébreux,NT,protestant,58,13
+JAS,Jas,James,Jacques,NT,protestant,59,5
+1PE,1Pet,1 Peter,1 Pierre,NT,protestant,60,5
+2PE,2Pet,2 Peter,2 Pierre,NT,protestant,61,3
+1JN,1John,1 John,1 Jean,NT,protestant,62,5
+2JN,2John,2 John,2 Jean,NT,protestant,63,1
+3JN,3John,3 John,3 Jean,NT,protestant,64,1
+JUD,Jude,Jude,Jude,NT,protestant,65,1
+REV,Rev,Revelation,Apocalypse,NT,protestant,66,22
+TOB,Tob,Tobit,Tobie,DC,catholic,67,14
+JDT,Jdt,Judith,Judith,DC,catholic,68,16
+WIS,Wis,Wisdom,Sagesse de Salomon,DC,catholic,69,19
+SIR,Sir,Sirach,Siracide (Ecclésiastique),DC,catholic,70,51
+BAR,Bar,Baruch,Baruch,DC,catholic,71,6
+LJE,EpJer,Letter of Jeremiah,Lettre de Jérémie,DC,catholic,72,1
+1MA,1Macc,1 Maccabees,1 Maccabées,DC,catholic,73,16
+2MA,2Macc,2 Maccabees,2 Maccabées,DC,catholic,74,15

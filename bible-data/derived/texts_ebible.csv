@@ -1,0 +1,4 @@
+text_id,title,short_title,language,script,direction,format,license,redistributable,source_url,sword_name,notes
+fraLSG,fra-fraLSG,fraLSG,,,ltr,"corpus txt (verse per line, unified 41899-line index) + USFM zip",see data/ebible/metadata/licenses/fra-fraLSG-copr.htm,,https://ebible.org/Scriptures/fra-fraLSG_usfm.zip,,eBible.org corpus via BibleNLP/ebible
+engKJV2006,eng-eng_kjv2006,engKJV2006,,,ltr,"corpus txt (verse per line, unified 41899-line index) + USFM zip",see data/ebible/metadata/licenses/eng-eng_kjv2006-copr.htm,,https://ebible.org/Scriptures/eng-eng_kjv2006_usfm.zip,,eBible.org corpus via BibleNLP/ebible
+grcTisch,grc-grc_tisch,grcTisch,,,ltr,"corpus txt (verse per line, unified 41899-line index) + USFM zip",see data/ebible/metadata/licenses/grc-grc_tisch-copr.htm,,https://ebible.org/Scriptures/grc-grc_tisch_usfm.zip,,eBible.org corpus via BibleNLP/ebible

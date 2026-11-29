@@ -1,0 +1,4 @@
+bible-data/data/stepbible/*.txt
+bible-data/data/ebible/corpus/
+__pycache__/
+*.pyc

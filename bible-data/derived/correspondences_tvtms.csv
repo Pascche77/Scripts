@@ -1,0 +1,26 @@
+corr_id,corr_type,text_a,ref_a,ua_a,text_b,ref_b,ua_b,detail,confidence,source
+vs001,versification,eng-standard,Rev.12.17,,source-tradition,Rev.12.17!a,,Rev.12:17 | Rev.12:17 | Rev.12:17a | Rev.12:17 | Rev.12:17,1.0,STEPBible TVTMS
+vs002,versification,eng-standard,Acts.19.40,,source-tradition,Acts.19.40!-,,Act.19:40 | Act.19:40-41 | Act.19:40-41 | Act.19:40-41 | Act.19:40-41,1.0,STEPBible TVTMS
+vs003,versification,eng-standard,Phil.1.16,,source-tradition,Phil.1.17,,Php.1:16 | Php.1:16 | Php.1:16 | Php.1:16 | Php.1:17,1.0,STEPBible TVTMS
+vs004,versification,eng-standard,Phil.1.17,,source-tradition,Phil.1.16,,Php.1:17 | Php.1:17 | Php.1:17 | Php.1:17 | Php.1:16,1.0,STEPBible TVTMS
+vs005,versification,eng-standard,Rev.12.18,,source-tradition,Rev.12.17!b,,Rev.12:18 | Rev.12:18 | Rev.12:17b | Rev.13:1a | Rev.13:1a | - ie : ESV merges 12:18 onto the end of 12:17.  NIV+KJV merge 12:18 onto the start of 13:1,1.0,STEPBible TVTMS
+vs006,versification,eng-standard,Num.26.1,,source-tradition,Num.25.19,,Num.26:1 | Num.25:19; 26:1,1.0,STEPBible TVTMS
+vs007,versification,eng-standard,Phil.1.16,,source-tradition,Phil.1.17,,Php.1:16 | Php.1:17,1.0,STEPBible TVTMS
+vs008,versification,eng-standard,Phil.1.17,,source-tradition,Phil.1.16,,Php.1:17 | Php.1:16,1.0,STEPBible TVTMS
+vs009,versification,eng-standard,Gen.31.55,,source-tradition,Gen.32.1,,Gen.31:55 | Gen.32:1,1.0,STEPBible TVTMS
+vs010,versification,eng-standard,Gen.32.1,,source-tradition,Gen.32.2,,Gen.32:1 | Gen.32:2,1.0,STEPBible TVTMS
+vs011,versification,eng-standard,Gen.32.2,,source-tradition,Gen.32.3,,Gen.32:2 | Gen.32:3,1.0,STEPBible TVTMS
+vs012,versification,eng-standard,Gen.32.3,,source-tradition,Gen.32.4,,Gen.32:3 | Gen.32:4,1.0,STEPBible TVTMS
+vs013,versification,eng-standard,Gen.32.4,,source-tradition,Gen.32.5,,Gen.32:4 | Gen.32:5,1.0,STEPBible TVTMS
+vs014,versification,eng-standard,Gen.32.5,,source-tradition,Gen.32.6,,Gen.32:5 | Gen.32:6,1.0,STEPBible TVTMS
+vs015,versification,eng-standard,Gen.32.6,,source-tradition,Gen.32.7,,Gen.32:6 | Gen.32:7,1.0,STEPBible TVTMS
+vs016,versification,eng-standard,Gen.32.7,,source-tradition,Gen.32.8,,Gen.32:7 | Gen.32:8,1.0,STEPBible TVTMS
+vs017,versification,eng-standard,Gen.32.8,,source-tradition,Gen.32.9,,Gen.32:8 | Gen.32:9,1.0,STEPBible TVTMS
+vs018,versification,eng-standard,Gen.32.9,,source-tradition,Gen.32.10,,Gen.32:9 | Gen.32:10,1.0,STEPBible TVTMS
+vs019,versification,eng-standard,Gen.32.10,,source-tradition,Gen.32.11,,Gen.32:10 | Gen.32:11,1.0,STEPBible TVTMS
+vs020,versification,eng-standard,Gen.32.11,,source-tradition,Gen.32.12,,Gen.32:11 | Gen.32:12,1.0,STEPBible TVTMS
+vs021,versification,eng-standard,Gen.32.12,,source-tradition,Gen.32.13,,Gen.32:12 | Gen.32:13,1.0,STEPBible TVTMS
+vs022,versification,eng-standard,Gen.32.13,,source-tradition,Gen.32.14,,Gen.32:13 | Gen.32:14,1.0,STEPBible TVTMS
+vs023,versification,eng-standard,Gen.32.14,,source-tradition,Gen.32.15,,Gen.32:14 | Gen.32:15,1.0,STEPBible TVTMS
+vs024,versification,eng-standard,Gen.32.15,,source-tradition,Gen.32.16,,Gen.32:15 | Gen.32:16,1.0,STEPBible TVTMS
+vs025,versification,eng-standard,Gen.32.16,,source-tradition,Gen.32.17,,Gen.32:16 | Gen.32:17,1.0,STEPBible TVTMS

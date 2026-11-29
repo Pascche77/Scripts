@@ -1,0 +1,5 @@
+text_id,title,short_title,language,script,direction,format,license,redistributable,source_url,sword_name,notes
+TAGNT,STEPBible Translators Amalgamated Greek NT (Mat-Jhn file),TAGNT,grc,Greek,ltr,tsv,CC BY 4.0,yes,https://github.com/STEPBible/STEPBible-Data,,"Greek NT words with dStrong, morphology, glosses, variants"
+TAHOT,STEPBible Translators Amalgamated Hebrew OT (Gen-Deu file),TAHOT,hbo,Hebrew,rtl,tsv,CC BY 4.0,yes,https://github.com/STEPBible/STEPBible-Data,,Leningrad-based Hebrew OT with morphology and dStrong
+SBLGNT,MorphGNT SBLGNT edition,SBLGNT,grc,Greek,ltr,txt,CC BY-SA 4.0 (morphology); SBLGNT EULA (text),yes,https://github.com/morphgnt/sblgnt,SBLGNT,Greek NT with Robinson morphology and lemmas
+TVTMS,STEPBible Translators Versification Traditions with Methodology,TVTMS,eng/heb/lat/grc,Latin,ltr,tsv,CC BY 4.0,yes,https://github.com/STEPBible/STEPBible-Data,,Verse mapping between English/Hebrew/Latin/Greek versifications
